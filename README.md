@@ -18,7 +18,7 @@ backend engineering  ·  AI engineering  ·  data-driven systems  ·  full-stack
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white&v=1)
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat)
